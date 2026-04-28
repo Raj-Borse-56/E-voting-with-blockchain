@@ -53,7 +53,7 @@ Built with **Rust**, **Anchor Framework**, **Web3.js**, and **Next.js**, this pr
 
 ```bash
 # 1️⃣ Clone the repository
-git clone https://github.com/<your-github-username>/votechain-dapp.git
+git clone https://github.com/Raj-Borse-56/votechain-dapp.git
 
 # 2️⃣ Navigate to the project directory
 cd votechain-dapp
